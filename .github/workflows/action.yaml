@@ -42,7 +42,7 @@ jobs:
           persist-credentials: false
       - name: Check a file which has problems
         id: broken
-        uses: ./
+        uses: $/
         with:
           files: testdata/err/assign_expression.yaml
           annotations: "false"
@@ -54,7 +54,7 @@ jobs:
           OUTCOME: ${{ steps.broken.outcome }}
       - name: Write SARIF for a file which has problems
         id: sarif
-        uses: ./
+        uses: $/
         with:
           files: testdata/err/assign_expression.yaml
           advanced-security: "true"

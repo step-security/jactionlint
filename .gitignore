@@ -1,1 +1,11 @@
 /.idea
+<<<<<<< ab1c0ed936acdfdb0e1142f83d5a54ce6b253a63
+=======
+/coverage.out
+/coverage.html
+/docs/node_modules
+/docs/.vitepress/dist
+/docs/.vitepress/cache
+/upstream/
+.claude/settings.local.json
+>>>>>>> 2bb19b59454c266a53cf51b18690d99b650e5786
