@@ -1,9 +1,18 @@
 [![StepSecurity Maintained Action](https://raw.githubusercontent.com/step-security/maintained-actions-assets/main/assets/maintained-action-banner.png)](https://docs.stepsecurity.io/actions/stepsecurity-maintained-actions)
 
+<div align="center">
+
+<a href="https://jactionlint.jdx.dev"><img src="https://jactionlint.jdx.dev/logo.svg" alt="" width="88" height="88"></a>
+
 # step-security/jactionlint
 
-An action that runs [jdx/jactionlint](https://github.com/jdx/jactionlint) — a static checker for GitHub Actions workflows, composite actions and `dependabot.yml`. It downloads a pinned release of jactionlint and reports correctness, security and policy findings as pull request annotations or code scanning alerts.
+**Lint, fix and run GitHub Actions workflows before you push.**
 
+[Documentation](https://jactionlint.jdx.dev) · [Playground](https://jactionlint.jdx.dev/playground) · [Rules](https://jactionlint.jdx.dev/rules)
+
+</div>
+
+jactionlint is a linter and a local runner for GitHub Actions. It finds the bugs and the security holes in your workflows, composite actions and `dependabot.yml` and fixes what it can. It also runs the jobs of a workflow on your machine, actions included, with every step in a sandbox, and it updates the actions that your workflows use. One binary does the four things:
 ## Usage
 
 ```yaml
@@ -62,6 +71,7 @@ jobs:
 | `token` | GitHub API token for online checks. Not passed to jactionlint when `online` is `false`. | `github.token` |
 | `annotations` | Annotate pull request files with findings. No effect when `advanced-security` is `true`. | `true` |
 | `advanced-security` | Upload findings to code scanning as SARIF. Requires `security-events: write`. Takes precedence over `annotations`. | `false` |
+| `fail-on-findings` | Fail the job when jactionlint reports findings and `advanced-security` is `true`. By default the findings are left to code scanning and the job fails only if jactionlint itself fails. No effect when `advanced-security` is `false`. | `false` |
 | `color` | Colorize the text output. | `true` |
 | `args` | Extra command-line options, split with shell word-splitting rules (e.g. `--ignore=unpinned-images`). | |
 | `working-directory` | Directory to run jactionlint in. | `.` |

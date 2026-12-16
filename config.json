@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "jdx/jactionlint",
-    "synced_tag": "v2.6.0",
-    "synced_commit": "72c00452809bcca05b8bc12acdcf15dd7a9c1c5e",
+    "synced_tag": "v2.7.2",
+    "synced_commit": "a802612e0846e690cda57bfdd3113b53cf4683a2",
     "archived": false
   }
 }
